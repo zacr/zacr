@@ -19,12 +19,11 @@ We build verifiable public financial datasets and deterministic Rust/WebAssembly
 
 | Repo | What it does |
 | --- | --- |
-| [`cmdrvl/edgar-change-interpreter`](https://github.com/cmdrvl/edgar-change-interpreter) | Claude skill for catching material changes, silent risks, and interpretation traps in SEC 10-K, 10-Q, and 8-K filings. |
 | [`cmdrvl/rvl`](https://github.com/cmdrvl/rvl) | Find the few cells driving 95%+ of the change between two CSVs or Excel files ([run in browser](https://cmdrvl.com/tools/rvl/)). |
 | [`cmdrvl/shape`](https://github.com/cmdrvl/shape) | Catch broken columns, duplicate keys, and type shifts between tables before bad math runs ([run in browser](https://cmdrvl.com/tools/shape/)). |
-| [`cmdrvl/redline`](https://github.com/cmdrvl/redline) | Diff two SEC filings, contracts, or HTML pages without formatting noise ([run in browser](https://cmdrvl.com/tools/redline/)). |
 | [`cmdrvl/verify`](https://github.com/cmdrvl/verify) | Check quotes, numeric scales, and spreadsheet totals against explicit rules offline ([run in browser](https://cmdrvl.com/tools/verify/)). |
 | [`cmdrvl/pack`](https://github.com/cmdrvl/pack) | Bundle locks, fingerprints, reports, and tool versions into immutable, content-addressed evidence packs ([run in browser](https://cmdrvl.com/tools/pack/)). |
+| [`cmdrvl/web`](https://github.com/cmdrvl/web) | Run CMD+RVL offline in any browser tab or Claude Artifact via Rust WebAssembly — zero install, zero uploads ([try live](https://cmdrvl.com/tools/)). |
 | [`cmdrvl/twinning`](https://github.com/cmdrvl/twinning) | Runnable offline twins of Postgres, REST, and Snowflake contracts so AI agents and tests never touch production. |
 
 ---
